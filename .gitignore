@@ -1,0 +1,50 @@
+# Datasets
+dataset/
+datasets/
+data/
+*.csv
+*.npy
+*.npz
+
+# Checkpoints, outputs & logs
+checkpoints/
+pretrain_checkpoints/
+test_results/
+gate_visualizations/
+gate_vis/
+results/
+logs/
+*.pt
+*.pth
+*.ckpt
+*.log
+*.out
+
+# Figures & archives
+*.png
+*.pdf
+*.jpg
+*.zip
+*.tar
+*.tar.gz
+
+# Python & IDE
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+*.swp
+*.DS_Store
+
+# Environment & secrets
+.env
+.env.*
+*.key
+*.pem
